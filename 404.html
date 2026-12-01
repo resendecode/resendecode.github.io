@@ -2,13 +2,25 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gabriel Resende — Portfolio</title>
-  <meta http-equiv="refresh" content="0; url=/portfolio/">
   <link rel="canonical" href="https://resendecode.github.io/portfolio/">
   <meta name="robots" content="noindex">
-  <script>location.replace("/portfolio/");</script>
+  <script>
+    // Redirige vers le portfolio, sauf si on y est déjà : si /portfolio/ est
+    // lui-même introuvable, on s'arrête ici au lieu de boucler.
+    if (!location.pathname.startsWith("/portfolio")) {
+      location.replace("/portfolio/");
+    }
+  </script>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+           background: #18181B; color: lightgray; font-family: monospace; text-align: center; }
+    a { color: #00ffff; }
+  </style>
 </head>
 <body>
-  <p>Redirection vers le <a href="/portfolio/">portfolio</a>…</p>
+  <p>Page introuvable · Page not found<br><br>
+     <a href="/portfolio/">→ Portfolio</a></p>
 </body>
 </html>
